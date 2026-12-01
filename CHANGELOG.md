@@ -4,7 +4,7 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.0.0] - 2026-12-01
 
 First release as a standalone library
 
@@ -13,7 +13,8 @@ First release as a standalone library
 - Composer package `zdenekgebauer/heureka-cz-feed`, requires PHP 8.4, `ext-libxml`, `ext-mbstring`, `ext-xmlreader`
   and `ext-xmlwriter`.
 - Codeception unit tests with 100 % line coverage and 100 % mutation score (Infection).
-- Lando environment, ECS, Rector, PHPStan (level max) and composer-dependency-analyser.
+- Lando environment, ECS, Rector, PHPStan (level max) and composer-dependency-analyser; GitHub Actions build on
+  PHP 8.4 and 8.5.
 - Heureka.sk support: enum `DeliveryIdSk` with the carriers of heureka.sk.
 - Elements `HEUREKA_CPC` (the property existed but was never written), `MANUFACTURER_POSTAL_ADDRESS`,
   `MANUFACTURER_ELECTRONIC_ADDRESS` and `PRODUCTNO`.
@@ -60,3 +61,5 @@ First release as a standalone library
 - **A gift with `ID` `0` keeps its attribute.** The ID was checked as a boolean, so `0` and `"0"` were dropped.
 - **Missing limits of the specification are applied:** `GIFT` 250, `EXTENDED_WARRANTY` `DESC` 128,
   `SALES_VOUCHER` `CODE` 24 and `DESC` 128. `PRODUCT` is no longer cut to 255, the specification sets no limit.
+
+[1.0.0]: https://github.com/zdenekgebauer/heureka-cz-feed/releases/tag/1.0.0
