@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HEUREKA>
+  <CATEGORY>
+    <CATEGORY_ID>971</CATEGORY_ID>
+    <CATEGORY_NAME>Auto-moto</CATEGORY_NAME>
+    <CATEGORY>
+      <CATEGORY_ID>1486</CATEGORY_ID>
+      <CATEGORY_NAME>Auta</CATEGORY_NAME>
+      <CATEGORY_FULLNAME>Heureka.cz | Auto-moto | Auta</CATEGORY_FULLNAME>
+    </CATEGORY>
+    <CATEGORY>
+      <CATEGORY_ID>2974</CATEGORY_ID>
+      <CATEGORY_NAME>Náplně a kapaliny</CATEGORY_NAME>
+      <CATEGORY>
+        <CATEGORY_ID>5813</CATEGORY_ID>
+        <CATEGORY_NAME>Čističe brzd</CATEGORY_NAME>
+        <CATEGORY_FULLNAME> Heureka.cz | Auto-moto | Náplně a kapaliny | Čističe brzd </CATEGORY_FULLNAME>
+      </CATEGORY>
+    </CATEGORY>
+  </CATEGORY>
+  <CATEGORY>
+    <CATEGORY_ID>0</CATEGORY_ID>
+    <CATEGORY_NAME>Without id</CATEGORY_NAME>
+    <CATEGORY_FULLNAME>Heureka.cz | Without id</CATEGORY_FULLNAME>
+  </CATEGORY>
+  <CATEGORY>
+    <CATEGORY_ID>42</CATEGORY_ID>
+    <CATEGORY_NAME>Empty full name</CATEGORY_NAME>
+    <CATEGORY_FULLNAME>  </CATEGORY_FULLNAME>
+  </CATEGORY>
+  <CATEGORY>
+    <CATEGORY_NAME>Missing id after empty full name</CATEGORY_NAME>
+    <CATEGORY_FULLNAME>Heureka.cz | Missing id</CATEGORY_FULLNAME>
+  </CATEGORY>
+</HEUREKA>

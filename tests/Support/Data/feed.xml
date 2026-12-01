@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SHOP>
+  <SHOPITEM>
+    <ITEM_ID>item-1</ITEM_ID>
+    <PRODUCTNAME><![CDATA[Product name]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[Product - osobní odběr v Praze]]></PRODUCT>
+    <DESCRIPTION><![CDATA[Description & more]]></DESCRIPTION>
+    <URL>https://example.org/product</URL>
+    <IMGURL>https://example.org/img.jpg</IMGURL>
+    <IMGURL_ALTERNATIVE>https://example.org/img2.jpg?a=1&amp;b=2</IMGURL_ALTERNATIVE>
+    <IMGURL_ALTERNATIVE>https://example.org/img3.jpg</IMGURL_ALTERNATIVE>
+    <PRICE_VAT>1234.50</PRICE_VAT>
+    <VAT>21%</VAT>
+    <ITEM_TYPE>bazar</ITEM_TYPE>
+    <HEUREKA_CPC>5,80</HEUREKA_CPC>
+    <MANUFACTURER><![CDATA[Black & Decker]]></MANUFACTURER>
+    <MANUFACTURER_POSTAL_ADDRESS><![CDATA[Street 1, 110 00 Praha]]></MANUFACTURER_POSTAL_ADDRESS>
+    <MANUFACTURER_ELECTRONIC_ADDRESS><![CDATA[info@example.org]]></MANUFACTURER_ELECTRONIC_ADDRESS>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Elektronika | Mobilní telefony]]></CATEGORYTEXT>
+    <EAN>8594000000001</EAN>
+    <ISBN>978-0-123456-47-2</ISBN>
+    <PRODUCTNO>MPN-1</PRODUCTNO>
+    <PARAM>
+      <PARAM_NAME><![CDATA[Barva]]></PARAM_NAME>
+      <VAL><![CDATA[černá]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[Barva]]></PARAM_NAME>
+      <VAL><![CDATA[bílá]]></VAL>
+    </PARAM>
+    <DELIVERY_DATE>2026-12-24</DELIVERY_DATE>
+    <DELIVERY>
+      <DELIVERY_ID>PPL</DELIVERY_ID>
+      <DELIVERY_PRICE>99.90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>129.00</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>ZASILKOVNA</DELIVERY_ID>
+      <DELIVERY_PRICE>0.00</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>0.00</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <ITEMGROUP_ID>group-1</ITEMGROUP_ID>
+    <ACCESSORY>acc-1</ACCESSORY>
+    <ACCESSORY>acc/2</ACCESSORY>
+    <GIFT ID="0"><![CDATA[Pouzdro]]></GIFT>
+    <GIFT><![CDATA[Nabíječka]]></GIFT>
+    <EXTENDED_WARRANTY>
+      <VAL>36</VAL>
+      <DESC><![CDATA[Prodloužená záruka]]></DESC>
+    </EXTENDED_WARRANTY>
+    <SPECIAL_SERVICE><![CDATA[Instalace zdarma]]></SPECIAL_SERVICE>
+    <SALES_VOUCHER>
+      <CODE>SLEVA10</CODE>
+      <DESC><![CDATA[Sleva 10 %]]></DESC>
+    </SALES_VOUCHER>
+    <SALES_VOUCHER>
+      <CODE>FREE</CODE>
+      <DESC><![CDATA[Doprava zdarma]]></DESC>
+    </SALES_VOUCHER>
+  </SHOPITEM>
+</SHOP>

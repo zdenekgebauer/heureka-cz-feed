@@ -1,0 +1,35 @@
+{
+    "$schema": "vendor/infection/infection/resources/schema.json",
+    "source": {
+        "directories": [
+            "src"
+        ]
+    },
+    "testFramework": "codeception",
+    "tmpDir": "build/cache/infection",
+    "logs": {
+        "text": "build/reports/infection.txt",
+        "html": "build/reports/infection.html",
+        "summary": "build/reports/infection-summary.txt"
+    },
+    "minMsi": 100,
+    "minCoveredMsi": 100,
+    // every ignore below is an equivalent mutant, the behaviour stays the same
+    "mutators": {
+        "@default": true,
+        "DecrementInteger": {
+            "ignore": [
+                // the reset value only has to fail "$categoryId > 0", which -1 does as well as 0
+                "ZdenekGebauer\\HeurekaCzFeed\\Categories::parse"
+            ]
+        },
+        "MethodCallRemoval": {
+            "ignore": [
+                // endDocument() closes the open SHOP element itself and adds no output of its own
+                "ZdenekGebauer\\HeurekaCzFeed\\Feed::close",
+                // the reader is released with the generator anyway, close() only frees it earlier
+                "ZdenekGebauer\\HeurekaCzFeed\\Categories::parse"
+            ]
+        }
+    }
+}
